@@ -1,0 +1,121 @@
+Region,Type of central heating in household,Observation,Percentage of the region
+North East,No central heating,9737,0.8282036647820787
+North East,Mains gas only,931565,79.23647396351208
+North East,Tank or bottled gas only,7349,0.6250866522012424
+North East,Electric only,59894,5.0944264453587165
+North East,Oil only,19024,1.6181315106104825
+North East,Wood only,1493,0.12699066155074906
+North East,Solid fuel only,4592,0.3905834680783923
+North East,Renewable energy only,2582,0.21961814341864305
+North East,District or communal heat networks only,8012,0.6814796921263239
+North East,Other central heating only,12030,1.023240226694917
+North East,Two or more types of central heating (not including renewable energy),113859,9.684547711658901
+North East,Two or more types of central heating (including renewable energy),5540,0.471217860007468
+North West,No central heating,47709,1.5129379358984156
+North West,Mains gas only,2480287,78.65434811494003
+North West,Tank or bottled gas only,23325,0.7396775735150715
+North West,Electric only,227984,7.2297814328085765
+North West,Oil only,43809,1.389261942899111
+North West,Wood only,3519,0.11159379983706481
+North West,Solid fuel only,4411,0.13988071926152112
+North West,Renewable energy only,6540,0.2073951267219107
+North West,District or communal heat networks only,14411,0.4569986500289687
+North West,Other central heating only,28292,0.8971900497272627
+North West,Two or more types of central heating (not including renewable energy),261480,8.29199965370722
+North West,Two or more types of central heating (including renewable energy),11634,0.3689350006548485
+Yorkshire and The Humber,No central heating,34538,1.4818991031717224
+Yorkshire and The Humber,Mains gas only,1806896,77.52729057630935
+Yorkshire and The Humber,Tank or bottled gas only,18973,0.8140619516033669
+Yorkshire and The Humber,Electric only,150616,6.462381009998035
+Yorkshire and The Humber,Oil only,52427,2.249450584341418
+Yorkshire and The Humber,Wood only,3351,0.14377913876682036
+Yorkshire and The Humber,Solid fuel only,8140,0.3492575916329208
+Yorkshire and The Humber,Renewable energy only,8354,0.3584395479731475
+Yorkshire and The Humber,District or communal heat networks only,14478,0.6211979621205685
+Yorkshire and The Humber,Other central heating only,21149,0.9074261431750176
+Yorkshire and The Humber,Two or more types of central heating (not including renewable energy),200902,8.619969124599148
+Yorkshire and The Humber,Two or more types of central heating (including renewable energy),10834,0.46484726630848455
+East Midlands,No central heating,22542,1.106446516107087
+East Midlands,Mains gas only,1555467,76.34819639204784
+East Midlands,Tank or bottled gas only,20868,1.024280272297165
+East Midlands,Electric only,127451,6.255776547083859
+East Midlands,Oil only,80064,3.9298435749089617
+East Midlands,Wood only,2953,0.1449443954424731
+East Midlands,Solid fuel only,8817,0.4327716676655215
+East Midlands,Renewable energy only,9460,0.46433253670362185
+East Midlands,District or communal heat networks only,9892,0.4855367286545694
+East Midlands,Other central heating only,15215,0.7468096771612692
+East Midlands,Two or more types of central heating (not including renewable energy),172879,8.485554398814529
+East Midlands,Two or more types of central heating (including renewable energy),11725,0.5755072931131042
+West Midlands,No central heating,36897,1.5187138041317314
+West Midlands,Mains gas only,1827071,75.20389052846483
+West Midlands,Tank or bottled gas only,30095,1.2387373481677224
+West Midlands,Electric only,190132,7.826004634717575
+West Midlands,Oil only,73488,3.0248323722262698
+West Midlands,Wood only,3724,0.15328319935459706
+West Midlands,Solid fuel only,4137,0.17028265191459935
+West Midlands,Renewable energy only,7490,0.30829515659665196
+West Midlands,District or communal heat networks only,8803,0.3623394210307513
+West Midlands,Other central heating only,24660,1.0150278453502586
+West Midlands,Two or more types of central heating (not including renewable energy),212334,8.739858982749466
+West Midlands,Two or more types of central heating (including renewable energy),10659,0.43873405529555587
+East of England,No central heating,31589,1.2016591714337668
+East of England,Mains gas only,1841498,70.05137740596216
+East of England,Tank or bottled gas only,29158,1.1091828839363629
+East of England,Electric only,248668,9.459437868944628
+East of England,Oil only,190464,7.2453326293317595
+East of England,Wood only,3664,0.13938013878670807
+East of England,Solid fuel only,3256,0.12385964298294799
+East of England,Renewable energy only,17427,0.6629305891473694
+East of England,District or communal heat networks only,12870,0.4895803455744904
+East of England,Other central heating only,17541,0.6672671982690082
+East of England,Two or more types of central heating (not including renewable energy),214304,8.152216501786759
+East of England,Two or more types of central heating (including renewable energy),18343,0.6977756238440465
+London,No central heating,76192,2.225305135386943
+London,Mains gas only,2414151,70.50901167969765
+London,Tank or bottled gas only,20782,0.606970434213716
+London,Electric only,432254,12.624646235714348
+London,Oil only,4264,0.12453671116770691
+London,Wood only,401,0.01171182485418632
+London,Solid fuel only,411,0.012003890311896703
+London,Renewable energy only,6147,0.17953263685457185
+London,District or communal heat networks only,116695,3.4082578587513033
+London,Other central heating only,61515,1.796640663105415
+London,Two or more types of central heating (not including renewable energy),278876,8.145004658444051
+London,Two or more types of central heating (including renewable energy),12202,0.3563782714982082
+South East,No central heating,49876,1.3097809459908376
+South East,Mains gas only,2839073,74.55617370432765
+South East,Tank or bottled gas only,42050,1.104264351169194
+South East,Electric only,351681,9.235405262390804
+South East,Oil only,123437,3.2415476507793537
+South East,Wood only,4029,0.10580454389680577
+South East,Solid fuel only,2795,0.0733987838648727
+South East,Renewable energy only,15750,0.41360674270903225
+South East,District or communal heat networks only,19240,0.50525674474424
+South East,Other central heating only,24473,0.642679226305914
+South East,Two or more types of central heating (not including renewable energy),310317,8.149155782681825
+South East,Two or more types of central heating (including renewable energy),25244,0.6629262611394799
+South West,No central heating,42552,1.7376127914958572
+South West,Mains gas only,1638032,66.88910876291459
+South West,Tank or bottled gas only,39912,1.629808275385003
+South West,Electric only,253309,10.34388415588043
+South West,Oil only,173493,7.084594285462275
+South West,Wood only,7898,0.3225151773649718
+South West,Solid fuel only,5408,0.22083591785132534
+South West,Renewable energy only,18646,0.7614102300768884
+South West,District or communal heat networks only,12142,0.495819104021966
+South West,Other central heating only,12668,0.517298337156174
+South West,Two or more types of central heating (not including renewable energy),224308,9.15962704537631
+South West,Two or more types of central heating (including renewable energy),20509,0.8374859170142069
+Wales,No central heating,15497,1.1503851938291785
+Wales,Mains gas only,964685,71.61123705937285
+Wales,Tank or bottled gas only,27590,2.0480820479929687
+Wales,Electric only,71122,5.279582871234358
+Wales,Oil only,105468,7.829181494661921
+Wales,Wood only,4693,0.34837437663033716
+Wales,Solid fuel only,7491,0.5560776593517698
+Wales,Renewable energy only,6336,0.47033881319621057
+Wales,District or communal heat networks only,4369,0.32432296004644
+Wales,Other central heating only,7838,0.5818364295820546
+Wales,Two or more types of central heating (not including renewable energy),124065,9.209688266917276
+Wales,Two or more types of central heating (including renewable energy),7960,0.5908928271846332
